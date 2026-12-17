@@ -1,0 +1,523 @@
+.preorder-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 100;
+  background-color: rgba(18, 2, 11, 0.72);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 16px;
+}
+
+.preorder-sheet {
+  width: 100%;
+  max-width: 860px;
+  max-height: 92vh;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  overflow: hidden;
+  display: grid;
+  grid-template-columns: 300px minmax(0, 1fr);
+  box-shadow: 0 32px 80px rgba(18, 2, 11, 0.34);
+}
+
+/* Left Column: Live Hardware Dossier Preview */
+.preorder-preview {
+  background-color: var(--color-surface);
+  border-right: 1px solid var(--color-border);
+  padding: 18px 20px;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 12px;
+}
+
+.preorder-preview__top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.preorder-preview__code,
+.preorder-preview__batch {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  color: var(--color-black-50);
+}
+
+.preorder-preview__code {
+  color: var(--color-accent-hover);
+}
+
+.preorder-preview__stage {
+  position: relative;
+  width: 100%;
+  flex: 1;
+  min-height: 210px;
+  max-height: 260px;
+  border-radius: var(--radius-md);
+  overflow: hidden;
+  background-color: #f5f5f5;
+  border: 1px solid var(--color-border);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.preorder-preview__stage--contain {
+  padding: 12px;
+}
+
+.preorder-preview__img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+.preorder-preview__img.is-contain {
+  object-fit: contain;
+}
+
+.preorder-preview__footer {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding-top: 10px;
+  border-top: 1px solid var(--color-border);
+}
+
+.preorder-preview__title-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  gap: 8px;
+}
+
+.preorder-preview__name {
+  font-family: var(--font-display);
+  font-size: 16px;
+  font-weight: 700;
+  color: var(--color-black);
+}
+
+.preorder-preview__edition {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  color: var(--color-accent-hover);
+  text-align: right;
+}
+
+.preorder-preview__meta {
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-black);
+  line-height: 16px;
+}
+
+.preorder-preview__spec {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  line-height: 15px;
+  color: var(--color-black-50);
+}
+
+/* Right Column: Compact Architectural Form Panel */
+.preorder-panel {
+  padding: 20px 26px;
+  overflow-y: auto;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.preorder-panel__header {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  padding-bottom: 10px;
+  border-bottom: 1px solid var(--color-border);
+}
+
+.preorder-panel__kicker {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--color-accent-hover);
+}
+
+.preorder-panel__title {
+  margin-top: 2px;
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+  line-height: 24px;
+  color: var(--color-black);
+}
+
+.preorder-panel__close {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  border: 1px solid var(--color-border);
+  background-color: var(--color-white);
+  color: var(--color-black);
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  transition: background-color 0.2s ease, border-color 0.2s ease, color 0.2s ease;
+}
+
+.preorder-panel__close:hover {
+  background-color: var(--color-black);
+  border-color: var(--color-black);
+  color: var(--color-white);
+}
+
+.preorder-form {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.preorder-step {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.preorder-step__label {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--color-black-50);
+}
+
+/* 01 / Prototype Selector */
+.preorder-proto-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.preorder-proto-btn {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  padding: 8px 12px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-white);
+  transition: border-color 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.preorder-proto-btn:hover {
+  border-color: var(--color-black);
+}
+
+.preorder-proto-btn.is-active {
+  background-color: var(--color-black);
+  border-color: var(--color-black);
+  color: var(--color-white);
+}
+
+.preorder-proto-btn__name {
+  font-family: var(--font-display);
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.preorder-proto-btn__type {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  opacity: 0.72;
+}
+
+/* 02 / Swatch Finish Selector */
+.preorder-swatch-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+}
+
+.preorder-swatch-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 7px 10px;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border);
+  background-color: var(--color-white);
+  text-align: left;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.preorder-swatch-btn:hover {
+  border-color: var(--color-accent);
+}
+
+.preorder-swatch-btn.is-active {
+  border-color: var(--color-accent);
+  background-color: var(--color-accent-soft);
+}
+
+.preorder-swatch-dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  flex-shrink: 0;
+  border: 1px solid rgba(18, 2, 11, 0.14);
+}
+
+.preorder-swatch-text {
+  font-family: var(--font-body);
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--color-black);
+  line-height: 16px;
+}
+
+/* 03 / Minimalist Architectural Bottom-Border Fields */
+.preorder-fields-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 14px;
+}
+
+.preorder-line-field {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.preorder-line-field span {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  color: var(--color-black-50);
+}
+
+.preorder-line-field input {
+  width: 100%;
+  padding: 6px 0;
+  border: none;
+  border-bottom: 1.5px solid var(--color-border);
+  border-radius: 0;
+  background: transparent;
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--color-black);
+  outline: none;
+  transition: border-color 0.2s ease;
+}
+
+.preorder-line-field input::placeholder {
+  color: rgba(74, 63, 72, 0.52);
+  font-weight: 400;
+}
+
+.preorder-line-field input:focus {
+  border-bottom-color: var(--color-accent);
+}
+
+.preorder-hp {
+  position: absolute;
+  left: -9999px;
+  width: 1px;
+  height: 1px;
+  opacity: 0;
+  pointer-events: none;
+}
+
+.preorder-consent {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  cursor: pointer;
+  font-family: var(--font-body);
+  font-size: 11px;
+  line-height: 15px;
+  color: var(--color-black);
+}
+
+.preorder-consent input[type='checkbox'] {
+  width: 15px;
+  height: 15px;
+  margin-top: 1px;
+  flex-shrink: 0;
+  accent-color: var(--color-accent);
+  cursor: pointer;
+}
+
+.preorder-disclaimer {
+  font-family: var(--font-body);
+  font-size: 11px;
+  line-height: 14px;
+  color: var(--color-black-50);
+}
+
+.preorder-error {
+  font-family: var(--font-body);
+  font-size: 11.5px;
+  line-height: 16px;
+  font-weight: 500;
+  color: #b42318;
+  background-color: #fef3f2;
+  border: 1px solid #fecdca;
+  border-radius: var(--radius-sm);
+  padding: 7px 10px;
+}
+
+.preorder-submit {
+  width: 100%;
+  height: 44px;
+}
+
+.preorder-submit:disabled {
+  opacity: 0.72;
+  cursor: wait;
+}
+
+/* Success State */
+.preorder-success {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 12px;
+  flex: 1;
+  padding: 8px 0;
+}
+
+.preorder-success__tag {
+  font-family: var(--font-mono);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  color: var(--color-accent-hover);
+  padding: 5px 9px;
+  border-radius: var(--radius-sm);
+  background-color: var(--color-accent-soft);
+}
+
+.preorder-success__title {
+  font-family: var(--font-display);
+  font-size: 20px;
+  font-weight: 700;
+  color: var(--color-black);
+}
+
+.preorder-success__copy {
+  font-size: 14px;
+  line-height: 22px;
+  color: var(--color-black-50);
+}
+
+.preorder-success__handle {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  color: var(--color-accent-hover);
+}
+
+@media (max-width: 809.98px) {
+  .preorder-backdrop {
+    padding: 10px;
+  }
+
+  .preorder-sheet {
+    grid-template-columns: 1fr;
+    max-height: 94vh;
+    overflow-y: auto;
+  }
+
+  .preorder-preview {
+    border-right: none;
+    border-bottom: 1px solid var(--color-border);
+    padding: 12px 14px;
+    flex-direction: row;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px;
+  }
+
+  .preorder-preview__top,
+  .preorder-preview__spec {
+    display: none;
+  }
+
+  .preorder-preview__stage {
+    width: 68px;
+    height: 68px;
+    min-height: 68px;
+    max-height: 68px;
+    flex: none;
+    flex-shrink: 0;
+  }
+
+  .preorder-preview__stage--contain {
+    padding: 4px;
+  }
+
+  .preorder-preview__footer {
+    flex: 1;
+    min-width: 0;
+    padding-top: 0;
+    border-top: none;
+    gap: 2px;
+  }
+
+  .preorder-preview__title-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 1px;
+  }
+
+  .preorder-panel {
+    padding: 14px 16px 16px;
+    gap: 10px;
+    overflow-y: visible;
+  }
+
+  .preorder-panel__header {
+    padding-bottom: 8px;
+  }
+
+  .preorder-panel__title {
+    font-size: 18px;
+    line-height: 22px;
+  }
+
+  .preorder-form {
+    gap: 10px;
+  }
+
+  .preorder-fields-row {
+    gap: 10px;
+  }
+
+  .preorder-proto-btn {
+    padding: 7px 10px;
+  }
+
+  .preorder-swatch-btn {
+    padding: 6px 8px;
+    gap: 6px;
+  }
+
+  .preorder-swatch-text {
+    font-size: 11px;
+  }
+}

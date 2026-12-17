@@ -1,0 +1,408 @@
+.benefits {
+  position: relative;
+  width: 100%;
+  background-color: var(--color-surface);
+  padding: 88px 16px 120px;
+  display: flex;
+  justify-content: center;
+  align-items: flex-start;
+  overflow: hidden;
+}
+
+.benefits__container {
+  width: 100%;
+  max-width: var(--container-max);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 42px;
+}
+
+.benefits__heading {
+  width: 100%;
+  max-width: 820px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 20px;
+}
+
+.benefits__title {
+  text-align: center;
+}
+
+.benefits__subtitle {
+  max-width: 560px;
+  text-align: center;
+}
+
+.benefits__wrapper {
+  width: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  gap: 24px;
+}
+
+.benefits__grid-left {
+  width: 705.6px;
+  flex-shrink: 0;
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  grid-template-rows: 319.8px 319.8px;
+  gap: 24px;
+}
+
+.benefits__col-right {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.benefits__card {
+  position: relative;
+  border-radius: var(--radius-lg);
+  overflow: hidden;
+  background-color: var(--color-white);
+  border: 1px solid var(--color-border);
+}
+
+.benefits__card-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  z-index: 0;
+}
+
+/* Card 1: Dark Roadmap 2019 -> 2030 */
+.benefits__stat-card {
+  padding: 26px;
+  display: flex;
+  flex-direction: column;
+  border-color: transparent;
+  background: radial-gradient(circle at 85% 15%, rgba(157, 52, 245, 0.34), transparent 55%),
+    linear-gradient(145deg, var(--color-black) 0%, var(--color-brand-dark) 100%);
+}
+
+.benefits__stat-inner {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.benefits__stat-label {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  font-weight: 700;
+  line-height: 18px;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: rgba(255, 255, 255, 0.78);
+  text-align: center;
+}
+
+.benefits__stat-number {
+  font-family: var(--font-display);
+  font-size: 36px;
+  font-weight: 700;
+  line-height: 44px;
+  color: var(--color-white);
+  text-align: center;
+}
+
+.benefits__stat-foot {
+  font-family: var(--font-body);
+  font-size: 13px;
+  font-weight: 400;
+  line-height: 19px;
+  color: rgba(255, 255, 255, 0.85);
+  text-align: center;
+}
+
+/* Card 2: Macro detail photo */
+.benefits__macro-card .benefits__card-bg {
+  transition: transform 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.benefits__macro-card:hover .benefits__card-bg {
+  transform: scale(1.05);
+}
+
+/* Card 4: Lavanda Pastel Demand Counter */
+.benefits__sound-card {
+  grid-column: span 2;
+  background-color: var(--color-accent-soft);
+  border-color: rgba(157, 52, 245, 0.18);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 28px 36px;
+}
+
+.benefits__sound-content {
+  position: relative;
+  z-index: 1;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 10px;
+  text-align: center;
+}
+
+.benefits__sound-kicker {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 16px;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--color-accent-hover);
+}
+
+.benefits__live-dot {
+  width: 6px;
+  height: 6px;
+  border-radius: 50%;
+  background-color: var(--color-accent);
+  animation: biocyLivePulse 1.8s ease-in-out infinite;
+}
+
+@keyframes biocyLivePulse {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.35;
+    transform: scale(0.75);
+  }
+}
+
+.benefits__sound-big {
+  font-family: var(--font-display);
+  font-size: 64px;
+  font-weight: 700;
+  line-height: 70px;
+  letter-spacing: 0.02em;
+  font-variant-numeric: tabular-nums;
+  color: var(--color-accent-hover);
+}
+
+.benefits__sound-lines {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 6px;
+  max-width: 520px;
+}
+
+.benefits__sound-line {
+  font-family: var(--font-body);
+  font-size: 18px;
+  font-weight: 700;
+  line-height: 24px;
+  color: var(--color-black);
+  text-align: center;
+}
+
+.benefits__sound-sub {
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 21px;
+  color: var(--color-black-50);
+  text-align: center;
+}
+
+/* Card 3: Vertical Prototipos V1.0 */
+.benefits__app-card {
+  height: 560px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+}
+
+.benefits__app-img {
+  object-position: 62% center;
+}
+
+.benefits__app-scrim {
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+  background: linear-gradient(
+    to top,
+    rgba(18, 2, 11, 0.88) 0%,
+    rgba(18, 2, 11, 0.42) 32%,
+    rgba(18, 2, 11, 0) 60%
+  );
+  pointer-events: none;
+}
+
+.benefits__app-inner {
+  position: relative;
+  z-index: 2;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  align-items: flex-start;
+}
+
+.benefits__app-badge {
+  display: inline-flex;
+  align-items: center;
+  padding: 6px 11px;
+  border-radius: 6px;
+  background-color: rgba(255, 255, 255, 0.78);
+  backdrop-filter: blur(8px);
+  -webkit-backdrop-filter: blur(8px);
+  border: 1px solid rgba(18, 2, 11, 0.08);
+  font-family: var(--font-mono);
+  font-size: 11px;
+  font-weight: 700;
+  line-height: 14px;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--color-black);
+}
+
+.benefits__app-review {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 4px;
+}
+
+.benefits__app-rating {
+  font-family: var(--font-display);
+  font-size: 28px;
+  font-weight: 700;
+  line-height: 34px;
+  color: var(--color-white);
+}
+
+.benefits__app-count {
+  font-family: var(--font-body);
+  font-size: 14px;
+  font-weight: 500;
+  line-height: 20px;
+  color: rgba(255, 255, 255, 0.92);
+}
+
+/* Card 5: Obsidian status bar (pure typography) */
+.benefits__clock-card {
+  height: 80px;
+  background-color: var(--color-black);
+  border-color: transparent;
+  padding: 16px 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.benefits__clock-text {
+  font-family: var(--font-display);
+  font-size: 17px;
+  font-weight: 700;
+  line-height: 22px;
+  letter-spacing: 0.12em;
+  color: var(--color-white);
+  text-align: center;
+  white-space: nowrap;
+}
+
+@media (max-width: 1180px) and (min-width: 810px) {
+  .benefits__grid-left {
+    width: 58%;
+  }
+
+  .benefits__sound-big {
+    font-size: 48px;
+    line-height: 54px;
+  }
+
+  .benefits__clock-text {
+    font-size: 14px;
+    letter-spacing: 0.1em;
+  }
+}
+
+@media (max-width: 809.98px) {
+  .benefits {
+    padding: 64px 16px 80px;
+  }
+
+  .benefits__wrapper {
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .benefits__grid-left {
+    width: 100%;
+    grid-template-columns: 1fr;
+    grid-template-rows: 240px 260px auto;
+    gap: 14px;
+  }
+
+  .benefits__sound-card {
+    grid-column: span 1;
+  }
+
+  .benefits__col-right {
+    width: 100%;
+    gap: 14px;
+  }
+
+  .benefits__app-card {
+    height: 440px;
+  }
+
+  .benefits__sound-content {
+    flex-direction: column;
+    text-align: center;
+    gap: 10px;
+  }
+
+  .benefits__sound-lines {
+    align-items: center;
+  }
+
+  .benefits__sound-big {
+    font-size: 42px;
+    line-height: 48px;
+  }
+
+  .benefits__sound-line {
+    font-size: 16px;
+    line-height: 22px;
+    text-align: center;
+  }
+
+  .benefits__sound-sub {
+    font-size: 13px;
+    line-height: 19px;
+    text-align: center;
+  }
+
+  .benefits__clock-text {
+    font-size: 13px;
+    letter-spacing: 0.08em;
+    white-space: normal;
+  }
+}
