@@ -1,0 +1,11 @@
+# Normalize line endings across Windows, macOS, and Linux
+* text=auto eol=lf
+
+# Binary media assets (never apply text conversion)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.webp binary
+*.mp4 binary
+*.webm binary
+*.ico binary

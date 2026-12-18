@@ -5,8 +5,12 @@
   "description": "BIOCY Corporation — Beyond The Evolution | Official Website & V1.0 Pre-Order Platform",
   "author": "BIOCY Corporation",
   "type": "module",
+  "engines": {
+    "node": ">=18.0.0"
+  },
   "scripts": {
     "dev": "vite",
+    "typecheck": "tsc --noEmit",
     "build": "tsc -b && vite build",
     "preview": "vite preview"
   },

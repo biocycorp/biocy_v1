@@ -10,16 +10,23 @@ Sitio web oficial y plataforma de preventa para los prototipos biónicos **Alfa 
 - **Bilingüe ES / EN** con selector flotante y persistencia en `localStorage`
 - **Formulario de preventa** con autorización de datos personales (**Ley 1581 de 2012 — Habeas Data**) conectado a **Web3Forms**
 
-## Desarrollo local
+## Inicio rápido en un computador nuevo (3 pasos)
+**Requisitos:** Git y Node.js `>= 18` *(recomendado Node 20 LTS; no requiere archivo `.env` para arrancar)*.
+
 ```bash
-npm install
+git clone https://github.com/biocycorp/biocy_v1.git
+cd biocy_v1
+npm ci
 npm run dev
 ```
 
-## Build de producción
+Abre `http://localhost:5173/` en tu navegador.
+
+## Build y verificación
 ```bash
-npm run build
-npm run preview
+npm run typecheck   # Verifica tipos TypeScript sin compilar
+npm run build       # Genera la versión de producción en dist/
+npm run preview     # Previsualiza el build de dist/ localmente
 ```
 
 ## Despliegue en Cloudflare Pages
