@@ -1,6 +1,8 @@
 # BIOCY Corporation — Beyond The Evolution
 
-Sitio web oficial y plataforma de preventa para los prototipos biónicos **Alfa V1.0** (prótesis canina delantera tipo *blade*) y **Mano V1.0** (prótesis biónica humana articulada) de **BIOCY Corporation** (`@biocy_corp`, Colombia).
+Sitio web oficial y plataforma de preventa para los prototipos biónicos **Alfa V1.0** (prótesis canina delantera tipo *blade*) y **Mano V1.0** (prótesis biónica humana articulada) de **BIOCY Corporation** (`@biocy_corp`, Colombia) — en producción en **`https://biocy.co/`**.
+
+> **Documentación técnica completa para desarrolladores:** consulta [`DOCUMENTACION_PROYECTO.md`](./DOCUMENTACION_PROYECTO.md) para ver arquitectura, tokens de diseño, flujo i18n, inventario multimedia, integración Web3Forms, despliegue en Cloudflare y guía de mantenimiento.
 
 ## Stack
 - **React 19** + **TypeScript** + **Vite 6**
